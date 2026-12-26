@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --primary: 0 71 255; --accent: 255 107 0; --bg: 10 10 15; }
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg text-ink font-sans antialiased; }
+  ::selection { @apply bg-primary/40; }
+}
+
+@layer utilities {
+  .gradient-text { @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent; }
+  .glow { box-shadow: 0 0 40px rgb(var(--primary) / 0.3); }
+  .grid-lines {
+    background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

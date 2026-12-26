@@ -1,0 +1,29 @@
+name: Redeploy the z88 API
+
+# After a template is merged, the z88 API picks it up on its next deploy.
+# If the maintainer adds a Render deploy hook URL as the repository secret
+# RENDER_DEPLOY_HOOK, this starts that deploy straight away. Without the
+# secret it does nothing. It only runs for pushes to main, never for pull
+# requests, so the secret is never available to outside code.
+on:
+  push:
+    branches: [main]
+    paths: ['templates/**']
+
+permissions:
+  contents: read
+
+jobs:
+  redeploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call the Render deploy hook
+        env:
+          HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "RENDER_DEPLOY_HOOK is not set; the API will pick up templates on its next deploy."
+            exit 0
+          fi
+          curl -fsS -X POST "$HOOK" > /dev/null
+          echo "Deploy started."

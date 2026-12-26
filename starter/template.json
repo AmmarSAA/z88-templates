@@ -1,0 +1,15 @@
+{
+  "id": "starter",
+  "name": "Starter",
+  "description": "A plain, light starting point that shows every part of the contract. Copy it to begin a new template.",
+  "inspiration": "The z88 template starter.",
+  "bestFor": ["other"],
+  "author": "z88 Technologies",
+  "version": "1.0.0",
+  "contractVersion": 1,
+  "themeMode": "css-vars",
+  "tone": "light",
+  "palette": { "primaryColor": "#2563EB", "accentColor": "#DB2777", "bgColor": "#FAFAF9" },
+  "lockedColors": ["bgColor"],
+  "preview": "preview.png"
+}

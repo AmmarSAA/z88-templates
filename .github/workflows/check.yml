@@ -1,0 +1,89 @@
+name: Check templates
+
+# Runs on every pull request, including ones from forks. It uses the plain
+# pull_request event, so no repository secrets are available to the build,
+# and GITHUB_TOKEN is read-only.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  scope:
+    name: Files changed
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Flag changes outside a template folder
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          git diff --name-only "$BASE...$HEAD" > changed.txt
+          cat changed.txt
+          outside=$(grep -vE '^templates/[a-z0-9][a-z0-9-]*/' changed.txt || true)
+          folders=$(grep -oE '^templates/[a-z0-9][a-z0-9-]*/' changed.txt | sort -u | wc -l)
+          if [ "$AUTHOR" != "$OWNER" ]; then
+            if [ -n "$outside" ]; then
+              echo "::error::Template pull requests may only change files under templates/<id>/. Also changed:"
+              echo "$outside"
+              exit 1
+            fi
+            if [ "$folders" -gt 1 ]; then
+              echo "::error::Please send one template per pull request."
+              exit 1
+            fi
+          fi
+
+  check:
+    name: Rules and test builds
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Pick templates to check
+        id: pick
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then
+            changed=$(git diff --name-only "$BASE...$HEAD")
+            if echo "$changed" | grep -qE '^(tools/|starter/|\.github/workflows/)'; then
+              echo "ids=" >> "$GITHUB_OUTPUT"   # checker or starter changed: check everything
+            else
+              ids=$(echo "$changed" | grep -oE '^templates/[a-z0-9][a-z0-9-]*/' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+              echo "ids=${ids:-none}" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "ids=" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Check
+        if: steps.pick.outputs.ids != 'none'
+        env:
+          IDS: ${{ steps.pick.outputs.ids }}
+        run: node tools/check.mjs --variants $IDS
+      - name: Nothing to build
+        if: steps.pick.outputs.ids == 'none'
+        run: echo "No template folders changed."

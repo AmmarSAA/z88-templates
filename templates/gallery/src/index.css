@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --primary: 212 175 55; --accent: 228 106 134; --bg: 11 11 12; }
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg text-cream font-sans antialiased; }
+  h1, h2, h3 { @apply font-display text-ivory; }
+  ::selection { @apply bg-primary/40 text-ivory; }
+}
+
+@layer utilities {
+  /* Gold-style gradient built from the site's primary colour */
+  .gold-text {
+    background: linear-gradient(135deg, rgb(var(--primary) / .55) 0%, rgb(var(--primary)) 35%, rgb(var(--primary) / .75) 60%, rgb(var(--primary)) 85%);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .gold-fill { background: linear-gradient(135deg, rgb(var(--primary) / .8), rgb(var(--primary)) 40%, rgb(var(--primary) / .7) 70%, rgb(var(--primary))); }
+  .gold-line { background: linear-gradient(90deg, transparent, rgb(var(--primary)) 20%, rgb(var(--primary) / .5) 50%, rgb(var(--primary)) 80%, transparent); }
+  .spectrum { background: linear-gradient(90deg, rgb(var(--accent)), rgb(var(--primary)), rgb(var(--accent) / .6)); }
+  .frame-gold { box-shadow: 0 0 0 1px rgb(var(--primary) / .55), 0 0 0 7px rgb(11 11 12), 0 0 0 8px rgb(var(--primary) / .3), 0 30px 60px -30px rgb(0 0 0 / .9); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

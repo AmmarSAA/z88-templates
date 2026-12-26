@@ -1,0 +1,7 @@
+# Every change needs the maintainer's review. Changes to the checks, the
+# workflows, the licence and the rules get extra care.
+*                @AmmarSAA
+/tools/          @AmmarSAA
+/.github/        @AmmarSAA
+/LICENSE         @AmmarSAA
+/CONTRIBUTING.md @AmmarSAA

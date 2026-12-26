@@ -1,0 +1,658 @@
+{
+  "neon": {
+    "template": "neon",
+    "handle": "sample",
+    "name": "Kai Moreno",
+    "tagline": "Streamer, speedrunner and late-night builder",
+    "bio": "I stream retro games, chase world records and build little tools for my community. Every week I go live with new runs, challenges and chats with viewers from all over the world.\n\nI work with game studios and gear brands on honest reviews and launch streams.",
+    "niche": "gaming",
+    "sections": {
+      "hero": true,
+      "about": true,
+      "portfolio": true,
+      "videos": true,
+      "contact": "collab"
+    },
+    "stats": [
+      {
+        "label": "85K",
+        "value": "Followers"
+      },
+      {
+        "label": "1,200+",
+        "value": "Streams"
+      },
+      {
+        "label": "14",
+        "value": "Speedrun records"
+      },
+      {
+        "label": "3M+",
+        "value": "Views"
+      }
+    ],
+    "socialLinks": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/",
+        "icon": "github",
+        "hoverColor": "#FFFFFF"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://linkedin.com/",
+        "icon": "linkedin",
+        "hoverColor": "#0A66C2"
+      },
+      {
+        "name": "YouTube",
+        "url": "https://youtube.com/",
+        "icon": "youtube",
+        "hoverColor": "#FF0000"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://instagram.com/",
+        "icon": "instagram",
+        "hoverColor": "#E1306C"
+      }
+    ],
+    "portfolioItems": [
+      {
+        "id": "p1",
+        "title": "Shopfront Dashboard",
+        "category": "Web apps",
+        "imageUrl": "/images/sample-1.jpg",
+        "description": "A live sales dashboard for a small online shop, with stock alerts and daily reports.",
+        "tags": [
+          "React",
+          "Node.js",
+          "Charts"
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "Clinic Booking",
+        "category": "Web apps",
+        "imageUrl": "/images/sample-2.jpg",
+        "description": "Online appointments with reminders, so the front desk spends less time on the phone.",
+        "tags": [
+          "Next.js",
+          "Postgres"
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "Pocket Budget",
+        "category": "Mobile",
+        "imageUrl": "/images/sample-3.jpg",
+        "description": "A simple money tracker that works offline and syncs when you are back online.",
+        "tags": [
+          "Flutter",
+          "API"
+        ]
+      },
+      {
+        "id": "p4",
+        "title": "Studio Brand Site",
+        "category": "Websites",
+        "imageUrl": "/images/sample-4.jpg",
+        "description": "A fast marketing site with a blog and a contact form that goes straight to email.",
+        "tags": [
+          "Astro",
+          "SEO"
+        ]
+      },
+      {
+        "id": "p5",
+        "title": "Course Platform",
+        "category": "Web apps",
+        "imageUrl": "/images/sample-5.jpg",
+        "description": "Video lessons, quizzes and certificates for an online teacher with 2,000 students.",
+        "tags": [
+          "LMS",
+          "Video"
+        ]
+      },
+      {
+        "id": "p6",
+        "title": "Event Check-in",
+        "category": "Mobile",
+        "imageUrl": "/images/sample-6.jpg",
+        "description": "QR ticket scanning for a weekend festival, built to keep working on poor signal.",
+        "tags": [
+          "PWA",
+          "Offline"
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "v1",
+        "title": "How I plan a web app in one afternoon",
+        "thumbnailUrl": "/images/sample-7.jpg",
+        "embedUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "views": "24K",
+        "duration": "12:40",
+        "category": "Tutorial"
+      },
+      {
+        "id": "v2",
+        "title": "Five habits that made me a faster developer",
+        "thumbnailUrl": "/images/sample-8.jpg",
+        "views": "18K",
+        "duration": "9:05",
+        "category": "Career"
+      },
+      {
+        "id": "v3",
+        "title": "Building a dashboard from scratch, live",
+        "thumbnailUrl": "/images/sample-9.jpg",
+        "views": "9.1K",
+        "duration": "1:02:11",
+        "category": "Live build"
+      }
+    ],
+    "theme": {
+      "primaryColor": "#8B5CF6",
+      "accentColor": "#EC4899",
+      "bgColor": "#09090B",
+      "style": "cyberpunk-dark"
+    },
+    "contact": {
+      "email": "kai@example.com",
+      "type": "collab"
+    }
+  },
+  "studio": {
+    "template": "studio",
+    "handle": "sample",
+    "name": "Sam Rivera",
+    "tagline": "Designing products people love to use",
+    "bio": "I am a product engineer who turns rough ideas into fast, friendly web apps. Over the last six years I have shipped dashboards, online stores and mobile apps for start-ups and small businesses.\n\nI care about clean code, clear writing and interfaces that feel obvious. When I am not building, I teach coding workshops and write about what I learn.",
+    "niche": "developer",
+    "sections": {
+      "hero": true,
+      "about": true,
+      "portfolio": true,
+      "videos": true,
+      "contact": "both"
+    },
+    "stats": [
+      {
+        "label": "6+",
+        "value": "Years building"
+      },
+      {
+        "label": "40+",
+        "value": "Projects shipped"
+      },
+      {
+        "label": "12K",
+        "value": "Newsletter readers"
+      },
+      {
+        "label": "99%",
+        "value": "Happy clients"
+      }
+    ],
+    "socialLinks": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/",
+        "icon": "github",
+        "hoverColor": "#FFFFFF"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://linkedin.com/",
+        "icon": "linkedin",
+        "hoverColor": "#0A66C2"
+      },
+      {
+        "name": "YouTube",
+        "url": "https://youtube.com/",
+        "icon": "youtube",
+        "hoverColor": "#FF0000"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://instagram.com/",
+        "icon": "instagram",
+        "hoverColor": "#E1306C"
+      }
+    ],
+    "portfolioItems": [
+      {
+        "id": "p1",
+        "title": "Shopfront Dashboard",
+        "category": "Web apps",
+        "imageUrl": "/images/sample-1.jpg",
+        "description": "A live sales dashboard for a small online shop, with stock alerts and daily reports.",
+        "tags": [
+          "React",
+          "Node.js",
+          "Charts"
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "Clinic Booking",
+        "category": "Web apps",
+        "imageUrl": "/images/sample-2.jpg",
+        "description": "Online appointments with reminders, so the front desk spends less time on the phone.",
+        "tags": [
+          "Next.js",
+          "Postgres"
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "Pocket Budget",
+        "category": "Mobile",
+        "imageUrl": "/images/sample-3.jpg",
+        "description": "A simple money tracker that works offline and syncs when you are back online.",
+        "tags": [
+          "Flutter",
+          "API"
+        ]
+      },
+      {
+        "id": "p4",
+        "title": "Studio Brand Site",
+        "category": "Websites",
+        "imageUrl": "/images/sample-4.jpg",
+        "description": "A fast marketing site with a blog and a contact form that goes straight to email.",
+        "tags": [
+          "Astro",
+          "SEO"
+        ]
+      },
+      {
+        "id": "p5",
+        "title": "Course Platform",
+        "category": "Web apps",
+        "imageUrl": "/images/sample-5.jpg",
+        "description": "Video lessons, quizzes and certificates for an online teacher with 2,000 students.",
+        "tags": [
+          "LMS",
+          "Video"
+        ]
+      },
+      {
+        "id": "p6",
+        "title": "Event Check-in",
+        "category": "Mobile",
+        "imageUrl": "/images/sample-6.jpg",
+        "description": "QR ticket scanning for a weekend festival, built to keep working on poor signal.",
+        "tags": [
+          "PWA",
+          "Offline"
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "v1",
+        "title": "How I plan a web app in one afternoon",
+        "thumbnailUrl": "/images/sample-7.jpg",
+        "embedUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "views": "24K",
+        "duration": "12:40",
+        "category": "Tutorial"
+      },
+      {
+        "id": "v2",
+        "title": "Five habits that made me a faster developer",
+        "thumbnailUrl": "/images/sample-8.jpg",
+        "views": "18K",
+        "duration": "9:05",
+        "category": "Career"
+      },
+      {
+        "id": "v3",
+        "title": "Building a dashboard from scratch, live",
+        "thumbnailUrl": "/images/sample-9.jpg",
+        "views": "9.1K",
+        "duration": "1:02:11",
+        "category": "Live build"
+      }
+    ],
+    "theme": {
+      "primaryColor": "#0047FF",
+      "accentColor": "#FF6B00",
+      "bgColor": "#0A0A0F",
+      "style": "studio"
+    },
+    "contact": {
+      "email": "sam@example.com",
+      "type": "both"
+    }
+  },
+  "atelier": {
+    "template": "atelier",
+    "handle": "sample",
+    "name": "Noor Saleem",
+    "tagline": "Hand-finished clothing, cut to fit you",
+    "bio": "I design made-to-measure clothing in small batches, with natural fabrics and careful hand finishing. Each piece starts with a conversation about how you want to feel in it.\n\nMy studio takes custom orders, bridal fittings and small wholesale runs for boutiques.",
+    "niche": "fashion",
+    "sections": {
+      "hero": true,
+      "about": true,
+      "portfolio": true,
+      "videos": true,
+      "contact": "collab"
+    },
+    "stats": [
+      {
+        "label": "9",
+        "value": "Years tailoring"
+      },
+      {
+        "label": "1,500+",
+        "value": "Pieces made"
+      },
+      {
+        "label": "4.9",
+        "value": "Average rating"
+      },
+      {
+        "label": "30+",
+        "value": "Boutiques stocked"
+      }
+    ],
+    "socialLinks": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/",
+        "icon": "github",
+        "hoverColor": "#FFFFFF"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://linkedin.com/",
+        "icon": "linkedin",
+        "hoverColor": "#0A66C2"
+      },
+      {
+        "name": "YouTube",
+        "url": "https://youtube.com/",
+        "icon": "youtube",
+        "hoverColor": "#FF0000"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://instagram.com/",
+        "icon": "instagram",
+        "hoverColor": "#E1306C"
+      }
+    ],
+    "portfolioItems": [
+      {
+        "id": "p1",
+        "title": "Linen Summer Set",
+        "category": "Ready to wear",
+        "imageUrl": "/images/sample-1.jpg",
+        "description": "A breathable two-piece in washed linen, cut loose for hot days.",
+        "tags": [
+          "Linen",
+          "Unisex"
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "Evening Kaftan",
+        "category": "Occasion",
+        "imageUrl": "/images/sample-2.jpg",
+        "description": "Silk crepe with hand-stitched trim along the neckline and cuffs.",
+        "tags": [
+          "Silk",
+          "Hand finished"
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "Tailored Waistcoat",
+        "category": "Made to measure",
+        "imageUrl": "/images/sample-3.jpg",
+        "description": "Fitted to your measurements, with a choice of six wool blends.",
+        "tags": [
+          "Wool",
+          "Bespoke"
+        ]
+      },
+      {
+        "id": "p4",
+        "title": "Everyday Shirt",
+        "category": "Ready to wear",
+        "imageUrl": "/images/sample-4.jpg",
+        "description": "Soft cotton poplin in five colours, sizes XS to 3XL.",
+        "tags": [
+          "Cotton"
+        ]
+      },
+      {
+        "id": "p5",
+        "title": "Bridal Dupatta",
+        "category": "Occasion",
+        "imageUrl": "/images/sample-5.jpg",
+        "description": "Sheer organza with a scalloped hand-embroidered border.",
+        "tags": [
+          "Bridal",
+          "Embroidery"
+        ]
+      },
+      {
+        "id": "p6",
+        "title": "Wrap Coat",
+        "category": "Made to measure",
+        "imageUrl": "/images/sample-6.jpg",
+        "description": "A long wrap coat in boiled wool, lined in cotton sateen.",
+        "tags": [
+          "Outerwear"
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "v1",
+        "title": "From sketch to fitting: a bridal order",
+        "thumbnailUrl": "/images/sample-7.jpg",
+        "views": "41K",
+        "duration": "8:12",
+        "category": "Behind the scenes"
+      },
+      {
+        "id": "v2",
+        "title": "How to measure yourself at home",
+        "thumbnailUrl": "/images/sample-8.jpg",
+        "views": "63K",
+        "duration": "5:30",
+        "category": "Guide"
+      }
+    ],
+    "theme": {
+      "primaryColor": "#B6862C",
+      "accentColor": "#8A641F",
+      "bgColor": "#FBF8F2",
+      "style": "atelier"
+    },
+    "contact": {
+      "email": "noor@example.com",
+      "type": "collab"
+    }
+  },
+  "gallery": {
+    "template": "gallery",
+    "handle": "sample",
+    "name": "Elif Ward",
+    "tagline": "Paintings stitched in thread and colour",
+    "bio": "I make embroidered paintings, one stitch at a time, inspired by gardens, old textiles and handwriting. Every piece is original and takes between two days and three weeks.\n\nI take commissions for names, portraits and wedding keepsakes, and run small workshops for beginners.",
+    "niche": "artist",
+    "sections": {
+      "hero": true,
+      "about": true,
+      "portfolio": true,
+      "videos": true,
+      "contact": "both"
+    },
+    "stats": [
+      {
+        "label": "300+",
+        "value": "Original pieces"
+      },
+      {
+        "label": "8",
+        "value": "Exhibitions"
+      },
+      {
+        "label": "50K",
+        "value": "Followers"
+      }
+    ],
+    "socialLinks": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/",
+        "icon": "github",
+        "hoverColor": "#FFFFFF"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://linkedin.com/",
+        "icon": "linkedin",
+        "hoverColor": "#0A66C2"
+      },
+      {
+        "name": "YouTube",
+        "url": "https://youtube.com/",
+        "icon": "youtube",
+        "hoverColor": "#FF0000"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://instagram.com/",
+        "icon": "instagram",
+        "hoverColor": "#E1306C"
+      }
+    ],
+    "portfolioItems": [
+      {
+        "id": "p1",
+        "title": "Garden at Dusk",
+        "category": "Embroidery",
+        "imageUrl": "/images/sample-1.jpg",
+        "description": "Silk thread on linen, framed in a 12-inch hoop.",
+        "tags": [
+          "Original"
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "Blue Lettering",
+        "category": "Calligraphy",
+        "imageUrl": "/images/sample-2.jpg",
+        "description": "Ink and gold leaf on handmade paper.",
+        "tags": [
+          "Ink"
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "Wildflower Study",
+        "category": "Embroidery",
+        "imageUrl": "/images/sample-3.jpg",
+        "description": "A small study of meadow flowers in cotton floss.",
+        "tags": [
+          "Floral"
+        ]
+      },
+      {
+        "id": "p4",
+        "title": "Name in Gold",
+        "category": "Commissions",
+        "imageUrl": "/images/sample-4.jpg",
+        "description": "A personalised name piece in metallic thread.",
+        "tags": [
+          "Custom"
+        ]
+      },
+      {
+        "id": "p5",
+        "title": "Tide Lines",
+        "category": "Textile art",
+        "imageUrl": "/images/sample-5.jpg",
+        "description": "Layered fabric and running stitch, inspired by the sea.",
+        "tags": [
+          "Mixed media"
+        ]
+      },
+      {
+        "id": "p6",
+        "title": "Night Garden",
+        "category": "Embroidery",
+        "imageUrl": "/images/sample-6.jpg",
+        "description": "Dark velvet ground with bright satin-stitch petals.",
+        "tags": [
+          "Original"
+        ]
+      },
+      {
+        "id": "p7",
+        "title": "Wedding Keepsake",
+        "category": "Commissions",
+        "imageUrl": "/images/sample-7.jpg",
+        "description": "Names and date stitched with flowers from the bouquet.",
+        "tags": [
+          "Custom"
+        ]
+      },
+      {
+        "id": "p8",
+        "title": "Script Sampler",
+        "category": "Calligraphy",
+        "imageUrl": "/images/sample-8.jpg",
+        "description": "Six alphabets in one sampler, framed in oak.",
+        "tags": [
+          "Ink"
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "v1",
+        "title": "Watch a flower come alive in 60 seconds",
+        "thumbnailUrl": "/images/sample-9.jpg",
+        "views": "120K",
+        "duration": "1:00",
+        "category": "Process"
+      },
+      {
+        "id": "v2",
+        "title": "Beginner stitches you can learn tonight",
+        "thumbnailUrl": "/images/sample-5.jpg",
+        "views": "35K",
+        "duration": "14:20",
+        "category": "Workshop"
+      },
+      {
+        "id": "v3",
+        "title": "Framing an embroidery hoop",
+        "thumbnailUrl": "/images/sample-2.jpg",
+        "views": "11K",
+        "duration": "6:45",
+        "category": "Guide"
+      }
+    ],
+    "theme": {
+      "primaryColor": "#D4AF37",
+      "accentColor": "#E46A86",
+      "bgColor": "#0B0B0C",
+      "style": "gallery"
+    },
+    "contact": {
+      "email": "elif@example.com",
+      "type": "both"
+    }
+  }
+}

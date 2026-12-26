@@ -1,0 +1,14 @@
+{
+  "id": "neon",
+  "name": "Neon",
+  "description": "Dark, glowing and bold, with a big hero, photo gallery and video hub. The original z88 template.",
+  "inspiration": "The first portfolio z88 designed for a creator, made into a template.",
+  "bestFor": ["cosplay", "gaming", "other"],
+  "author": "z88 Technologies",
+  "version": "1.1.0",
+  "contractVersion": 1,
+  "themeMode": "tailwind-config",
+  "tone": "dark",
+  "palette": { "primaryColor": "#8B5CF6", "accentColor": "#EC4899", "bgColor": "#09090B" },
+  "preview": "preview.png"
+}
